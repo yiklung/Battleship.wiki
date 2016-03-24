@@ -89,3 +89,7 @@ When a part of the ship is hit, it will results in an explosion of that particul
 
 
 # Assets:
+* A grid with 10×10 size
+* Two player or a player with one AI player
+* Sounds effect
+* Image of the ship
