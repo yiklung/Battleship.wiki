@@ -15,7 +15,7 @@ Battleship or also known as Sea Battle is a two players guessing game which star
 
 - plastic board game
 
-![](http://cimsec.org/wp-content/uploads/2014/01/Battleship.jpg)
+![](https://earwaxtasteslikecrayons.files.wordpress.com/2011/03/20110328_6.jpg)
 
 ## Target platform
 - Paper
@@ -24,20 +24,16 @@ Battleship or also known as Sea Battle is a two players guessing game which star
 - Board game
 
 ## Visual style
-
-### Digital
+- Digital
 
 ![](http://images.wildtangent.com/pogobattleship/screen_03.jpg)
 
-### Console
-![](http://nicoblog.org/wp-content/uploads/battleship-the-video-game-screenshots-2.jpg)
-
 ## Audio style
-- Attack voice
-- Miss voice
-- Target Hit voice
-- Background Music
-- Action voice
+- Action voice: Declaration of action on that turn
+- Attack voice: Declaration of attack
+- Miss voice: Declaration of missed attack
+- Target Hit voice: Declaration of attack hit on target
+- Background Music: Game BGM
 
 # Game screens and flow
 
