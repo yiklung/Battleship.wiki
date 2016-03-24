@@ -49,24 +49,35 @@ When a part of the ship is hit, it will results in an explosion of that particul
 **Mechanics:**
 *******
 
-1. Each player must call out the coordinates of the place where they want to bombard their opponents' ship.  
+1. Each player is given a fixed amount of ship to be placed on the map.
 
-2. Each player must call our "Hit" or "No damage" during the opponent's attack.
+2. Each player is given two map for viewing. Left for opponent's map to be bombed and right for the player's map to place their ship.
 
-3. Each player have to apply indication where both player declared.
+3. After each player has placed their ship, the game begins. 
 
-4. To win the game, just sunk all your opponent's ship on their map.
+4. Each player have to touch/click the coordinates (eg: C3) to bombard their opponent's ship
+
+5. Each player's map will appear an indicator whereby they have successfully sunk a ship or being sunk by their opponent. (red for sunk and white for miss)
+
+6. Each player can continue if they hit a part of a ship or sunk a ship.
+
+7. To win the game, just sunk all your opponent's ship on their map.
+
 
 **Rules:**
+*******
 
-***
+1. Each player cannot see each and other's map.
 
-1. Each player must not see each and other's map.
+2. Each ship that the player placed on the map must not be moved when the game is running.
 
-2. Each ship on the map musty not be moved when the game is running.
+3. When attacking or being attack, each user must put an indicator on each of their map (red for attacking, white for being attack).
 
-3. after the attack phase, each user must put an indicator on each of their map (red for attacking, white for being attack).
+4. Each player must call our "Hit" or "Miss" to indicate that the ship has been hit or missed.
 
-4. If a player has sunk all of other player's ship, the player wins the game.
+5. If a player successfully hit a part of the battle ship, he/she can continue to attack. But if he/she missed to hit a ship, their turn is ended.
+
+6. If a player has sunk all of other player's ship, the player wins the game.
+
 
 # Assets:
