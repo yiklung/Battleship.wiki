@@ -6,6 +6,7 @@ Team Members:
 - Gary Yeo Kia Khay
 
 Title: Battleship
+
 ![](http://web-vassets.ea.com/Assets/Richmedia/Image/FullImageLogo/battleship-iphone-logo.png?cb=1412974800)
 
 # Overview of the gameplay
