@@ -25,7 +25,12 @@ Battleship or also known as Sea Battle is a two players guessing game which star
 
 ## Visual style
 
-### Board game
+### Digital
+
+![](http://images.wildtangent.com/pogobattleship/screen_03.jpg)
+
+### Console
+![](http://nicoblog.org/wp-content/uploads/battleship-the-video-game-screenshots-2.jpg)
 
 ## Audio style
 - Attack voice
