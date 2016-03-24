@@ -13,11 +13,13 @@ Battleship or also known as Sea Battle is a two players guessing game which star
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e4/Battleships_Paper_Game.svg)
 - pen-and-pencil game
 
+![](http://cimsec.org/wp-content/uploads/2014/01/Battleship.jpg)
+- plastic board game
 # Game screens and flow
 
 # User Interface
 ![](https://ix.cs.uoregon.edu/~norris/cis330/projects/battleship.png)
-
+Each Player starts off with a 2D 10 by 10 square board where each player decides where their ships are placed. Each ship varies with different sizes from 2 to 5 units, and each player are able to put the ships either vertically or horizontally. 
 
 # Gameplay
 **Mechanics:**
