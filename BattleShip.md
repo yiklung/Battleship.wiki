@@ -1,11 +1,11 @@
 # Team and Title Details
-- Team Members:
+Team Members:
 - Bong Yik Lung
 - Sim Min Khang
 - Lau Hwee Seng
 - Gary Yeo Kia Khay
 
-- Title: Battleship
+Title: Battleship
 
 # Overview of the gameplay
 
