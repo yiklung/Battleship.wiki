@@ -27,7 +27,9 @@ Each Player starts off with a 2D 10 by 10 square board where each player decides
 
 4. To win the game, just sunk all your opponent's ship on their map.
 
-Rules:
+**Rules:**
+
+***
 
 1. Each player must not see each and other's map.
 
@@ -37,5 +39,4 @@ Rules:
 
 4. If a player has sunk all of other player's ship, the player wins the game.
 
-Rules:
 # Assets:
