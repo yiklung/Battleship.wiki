@@ -24,9 +24,11 @@ Battleship or also known as Sea Battle is a two players guessing game which star
 - Board game
 
 ## Visual style
+
 ### Board game
 
 - Battleship
+
 ![](https://static-secure.guim.co.uk/sys-images/Guardian/Pix/pictures/2012/4/4/1333548724913/Battleship-board-game-009.jpg)
 - 
 ## Audio style
