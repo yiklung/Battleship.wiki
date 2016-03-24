@@ -23,5 +23,19 @@ Each Player starts off with a 2D 10 by 10 square board where each player decides
 
 2. Each player must call our "Hit" or "No damage" during the opponent's attack.
 
+3. Each player have to apply indication where both player declared.
+
+4. To win the game, just sunk all your opponent's ship on their map.
+
+Rules:
+
+1. Each player must not see each and other's map.
+
+2. Each ship on the map musty not be moved when the game is running.
+
+3. after the attack phase, each user must put an indicator on each of their map (red for attacking, white for being attack).
+
+4. If a player has sunk all of other player's ship, the player wins the game.
+
 Rules:
 # Assets:
