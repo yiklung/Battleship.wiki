@@ -83,7 +83,7 @@ When a part of the ship is hit, it will results in an explosion of that particul
 
 >5. If a player successfully hit a part of the battle ship, he/she can continue to attack. But if he/she missed to hit a ship, their turn is ended.
 
-6. If a player has sunk all of other player's ship, the player wins the game.
+>6. If a player has sunk all of other player's ship, the player wins the game.
 
 
 # Assets:
