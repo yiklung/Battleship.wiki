@@ -10,19 +10,24 @@ Title: Battleship
 ![](http://web-vassets.ea.com/Assets/Richmedia/Image/FullImageLogo/battleship-iphone-logo.png?cb=1412974800)
 
 # Overview of the gameplay
-## Description:
+## Description
 Battleship or also known as Sea Battle is a two players guessing game which started as a pencil and paper game which dates from World War I. It was published as a pad-and-pencil game in 1930s and later on released as a plastic board game by Milton Bradley in 1967.
-
-- pen-and-pencil game
-
-![](https://upload.wikimedia.org/wikipedia/commons/e/e4/Battleships_Paper_Game.svg)
 
 - plastic board game
 
 ![](http://cimsec.org/wp-content/uploads/2014/01/Battleship.jpg)
 
 ## Target platform
+- Paper
+- Web-based
+- Mobile Application
+- Board game
 ## Visual style
+### Board game
+- 
+- Battleship
+![](https://static-secure.guim.co.uk/sys-images/Guardian/Pix/pictures/2012/4/4/1333548724913/Battleship-board-game-009.jpg)
+- 
 ## Audio style
 
 # Game screens and flow
