@@ -13,8 +13,7 @@ Title: Battleship
 
 # User Interface
 ![](https://ix.cs.uoregon.edu/~norris/cis330/projects/battleship.png)
-
-Testing
+Each Player starts off with a 2D 10 by 10 square board where each player decides where their ships are placed. Each ship varies with different sizes from 2 to 5 units.
 
 # Gameplay
 **Mechanics:**
