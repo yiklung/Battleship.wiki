@@ -32,6 +32,7 @@ Battleship or also known as Sea Battle is a two players guessing game which star
 Each Player starts off with a 2D 10 by 10 square board where each player decides where their ships are placed. Each ship varies with different sizes from 2 to 5 units, and each player is able to put the ships either vertically or horizontally. During play time each player will be able to see their own field with the ships that they placed, and also an empty field where their opponent have hid the ships. Each player take turns in choosing which location to bombard on their opponent’s field by calling out and alphabet between ‘A’ and ‘J’ continuing with a number between 1 and 10. 
 
 ![]( http://img.bhs4.com/07/3/0731B2C87E82496D323CC80C2582840399D8DB3B_lis.jpg)
+
 When a part of the ship is hit, it will results in an explosion of that particular part only. And within that explosion there will also be an explosion sound effect to it.
 
 
