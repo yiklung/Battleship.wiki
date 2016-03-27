@@ -5,14 +5,28 @@ Team Members:
 - Lau Hwee Seng
 - Gary Yeo Kia Khay
 
+
+|Table of Contents
+|---
+|[Description](#description)  
+|[Target Platform](#platform)  
+|[Digital](#digital)  
+|[Audio Style](#audio)  
+|[Game Screens & Flow](#screenflow)  
+|[User Interface](#ui)  
+|[Gameplay](#gplay)  
+|[Assets](#assets)  
+
 Title: Battleship
 
 ![](http://web-vassets.ea.com/Assets/Richmedia/Image/FullImageLogo/battleship-iphone-logo.png?cb=1412974800)
 
 # Overview of the gameplay
+<a name="description"/>
 ## Description
 >Battleship or also known as Sea Battle is a two players guessing game which started as a pencil and paper game which dates from World War I. It was published as a pad-and-pencil game in 1930s and later on released as a plastic board game by Milton Bradley in 1967.
 
+<a name="platform"/>
 ## Target platform
 >- Paper
 - Web-based
@@ -20,10 +34,12 @@ Title: Battleship
 - Board game
 
 ## Visual style
+<a name="digital"/>
 >- Digital
 
 >![](http://images.wildtangent.com/pogobattleship/screen_03.jpg)
 
+<a name="audio"/>
 ## Audio style
 >- Action voice: Declaration of action on that turn
 - Attack voice: Declaration of attack
@@ -31,6 +47,7 @@ Title: Battleship
 - Target Hit voice: Declaration of attack hit on target
 - Background Music: Game BGM
 
+<a name="screenflow"/>
 # Game screens and flow
 
 >1. In the Start page click 'Start' button to start the Battleship program.
@@ -41,6 +58,7 @@ Title: Battleship
 6. Click exit button, it will back to the Start page.
 7. In the Start page click the 'Stop' button to stop the program or click 'Start' button to start the program again.
 
+<a name="ui"/>
 # User Interface
 >![](https://ix.cs.uoregon.edu/~norris/cis330/projects/battleship.png)
 Each Player starts off with a 2D 10 by 10 square board where each player decides where their ships are placed. Each ship varies with different sizes from 2 to 5 units, and each player is able to put the ships either vertically or horizontally. During play time each player will be able to see their own field with the ships that they placed, and also an empty field where their opponent have hid the ships. Each player take turns in choosing which location to bombard on their opponent’s field by calling out and alphabet between ‘A’ and ‘J’ continuing with a number between 1 and 10. 
@@ -51,6 +69,7 @@ Each Player starts off with a 2D 10 by 10 square board where each player decides
 
 
 
+<a name="gplay"/>
 # Gameplay
 **Mechanics:**
 *******
@@ -86,6 +105,7 @@ Each Player starts off with a 2D 10 by 10 square board where each player decides
 >6. If a player has sunk all of other player's ship, the player wins the game.
 
 
+<a name="assets"/>
 # Assets:
 >* A grid with 10×10 size
 * Two player or a player with one AI player
