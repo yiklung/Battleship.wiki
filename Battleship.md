@@ -107,7 +107,7 @@ Each Player starts off with a 2D 10 by 10 square board where each player decides
 
 <a name="assets"/>
 # Assets:
->* A grid with 10×10 size
+>* A grid with 10×10 size or larger size
 * Two player or a player with one AI player
 * Sounds effect
 * Image of the ship
