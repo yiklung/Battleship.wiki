@@ -86,7 +86,7 @@ Each Player starts off with a 2D 10 by 10 square board where each player decides
 
 >6. Each player can continue if they hit a part of a ship or sunk a ship.
 
-7. To win the game, just sunk all your opponent's ship on their map.
+>7. To win the game, just sunk all your opponent's ship on their map.
 
 
 **Rules:**
